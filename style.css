@@ -1,0 +1,30 @@
+.header {
+  position: relative;
+  height: 180px;
+  background: url('header.jpg') center / cover no-repeat;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.header-title {
+  position: relative;
+  font-weight: 700;
+  font-size: 2rem;
+  text-align: center;
+  padding-top: 50px;
+  z-index: 1;
+}
+
+.pagination-header {
+  position: relative;
+  z-index: 1;
+  margin-top: 10px;
+  text-align: center;
+}
